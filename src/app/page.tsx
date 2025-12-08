@@ -157,7 +157,7 @@ export default function Home() {
               className="group relative flex items-center gap-3 rounded-[18px] transition hover:translate-y-[-1px] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--color-brand-blue)]"
             >
            
-              <div className="relative flex items-center gap-2 rounded-full border border-[color:var(--color-border-subtle)] bg-[color:var(--color-pure-white)] px-1 py-1 shadow-sm transition">
+              <div className="relative flex items-center gap-2 rounded-full border border-[color:var(--color-border-subtle)] bg-[color:var(--color-surface)] px-1 py-1 shadow-sm transition">
                
                 <div
                   className={`relative h-9 w-16 rounded-full transition ${
@@ -199,7 +199,7 @@ export default function Home() {
         </header>
 
         <main className="grid gap-6 lg:grid-cols-[1.1fr,0.9fr]">
-          <section className="glass-card bg-[color:var(--color-pure-white)] p-6">
+          <section className="glass-card bg-[color:var(--color-surface)] p-6">
             <div className="flex flex-col gap-4">
               <div className="flex items-center justify-between gap-4">
                 <div>
@@ -224,7 +224,7 @@ export default function Home() {
                   required
                   value={url}
                   onChange={(e) => setUrl(e.target.value)}
-                  className="w-full rounded-[16px] border border-[color:var(--color-border-subtle)] bg-[color:var(--color-pure-white)] px-4 py-3 text-base shadow-sm outline-none transition focus:border-[color:var(--color-brand-blue)] focus:ring-2 focus:ring-[color:var(--color-brand-blue)]/25"
+                  className="w-full rounded-[16px] border border-[color:var(--color-border-subtle)] bg-[color:var(--color-surface)] px-4 py-3 text-base shadow-sm outline-none transition focus:border-[color:var(--color-brand-blue)] focus:ring-2 focus:ring-[color:var(--color-brand-blue)]/25"
                 />
                 <div className="flex flex-col gap-2 text-sm text-[color:var(--color-muted)]">
                   <p>
@@ -259,7 +259,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="glass-card flex flex-col gap-4 bg-[color:var(--color-pure-white)] p-6">
+          <section className="glass-card flex flex-col gap-4 bg-[color:var(--color-surface)] p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-wide text-[color:var(--color-muted)]">
@@ -382,7 +382,7 @@ export default function Home() {
           </section>
         </main>
 
-        <section className="glass-card bg-[color:var(--color-pure-white)] p-6">
+        <section className="glass-card bg-[color:var(--color-surface)] p-6">
           <div className="grid gap-4 md:grid-cols-3">
             <div className="flex flex-col gap-2">
               <p className="text-sm font-semibold uppercase tracking-wide text-[color:var(--color-muted)]">
@@ -418,8 +418,8 @@ export default function Home() {
           </div>
         </section>
 
-        <footer className="glass-card flex flex-col gap-6 bg-[color:var(--color-surface)] p-6 md:flex-row md:items-center md:justify-between">
-          <div className="flex items-center gap-3">
+        <footer className="glass-card flex flex-col gap-6 bg-[color:var(--color-surface)] p-6 md:flex-row md:items-center md:justify-between md:gap-10">
+          <div className="flex flex-1 items-start gap-3 md:items-center">
             <Image
               src={logoSrc}
               alt="Inklura"
@@ -438,14 +438,14 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="flex flex-col gap-2 text-right">
+          <div className="flex w-full flex-col gap-2 text-left md:w-auto md:items-end md:text-right">
             <a
-              className="text-sm font-semibold text-[color:var(--color-brand-blue)] underline decoration-2 underline-offset-4 hover:text-[color:var(--color-brand-blue)]"
+              className="self-start text-sm font-semibold text-[color:var(--color-brand-blue)] underline decoration-2 underline-offset-4 hover:text-[color:var(--color-brand-blue)] md:self-end"
               href="https://www.inklura.fr/"
             >
               inklura.fr
             </a>
-            <p className="text-xs text-[color:var(--color-muted)]">
+            <p className="text-xs text-[color:var(--color-muted)] md:max-w-xs">
               30 jours gratuits, support inclus, démo live disponible.
             </p>
           </div>
