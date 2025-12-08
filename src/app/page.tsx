@@ -215,7 +215,7 @@ export default function Home() {
                 </span>
               </div>
               <form className="flex flex-col gap-3" onSubmit={handleSubmit}>
-                <label className="text-sm font-medium text-[#374151]">
+                <label className="text-sm font-medium text-[color:var(--color-text-primary)]">
                   Coller une URL Next.js / React (http ou https)
                 </label>
                 <input
