@@ -42,10 +42,11 @@ export async function OPTIONS() {
 }
 
 export async function POST(req: NextRequest) {
+  const forwardedFor = req.headers.get("x-forwarded-for");
   const clientKey =
-    req.headers.get("x-forwarded-for") ||
-    req.ip ||
+    forwardedFor?.split(",")[0]?.trim() ||
     req.headers.get("x-real-ip") ||
+    req.headers.get("cf-connecting-ip") ||
     "anon";
 
   if (rateLimit(clientKey)) {
