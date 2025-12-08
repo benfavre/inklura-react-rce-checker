@@ -419,7 +419,7 @@ export default function Home() {
         </section>
 
         <footer className="glass-card flex flex-col gap-6 bg-[color:var(--color-surface)] p-6 md:flex-col md:items-start md:gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-          <div className="flex flex-1 items-start gap-3 lg:items-center">
+          <div className="flex flex-1 flex-col items-start gap-4 md:flex-row md:items-center lg:items-center">
             <Image
               src={logoSrc}
               alt="Inklura"
@@ -427,7 +427,7 @@ export default function Home() {
               height={46}
               className="h-auto w-auto"
             />
-            <div>
+            <div className="md:w-full lg:w-[44rem]">
               <p className="text-sm font-semibold text-[color:var(--color-text-primary)]">
                 Inklura, la super-app française
               </p>
@@ -438,7 +438,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="flex w-full flex-col gap-2 text-left md:w-full md:items-start md:text-left lg:w-auto lg:items-end lg:text-right">
+          <div className="flex flex-col gap-2 text-left md:items-start md:text-left lg:items-end lg:text-right">
             <a
               className="self-start text-sm font-semibold text-[color:var(--color-brand-blue)] underline decoration-2 underline-offset-4 hover:text-[color:var(--color-brand-blue)] lg:self-end"
               href="https://www.inklura.fr/"
