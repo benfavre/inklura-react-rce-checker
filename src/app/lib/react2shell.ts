@@ -218,7 +218,7 @@ export async function scanReact2Shell(
       continue;
     }
 
-    const verdict = analyze(evidence.status, evidence.bodySnippet, {
+    const verdict = analyze(evidence.status, evidence.bodySnippet ?? null, {
       ...evidence.headers,
     });
 
