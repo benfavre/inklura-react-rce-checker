@@ -418,8 +418,8 @@ export default function Home() {
           </div>
         </section>
 
-        <footer className="glass-card flex flex-col gap-6 bg-[color:var(--color-surface)] p-6 md:flex-row md:items-center md:justify-between md:gap-10">
-          <div className="flex flex-1 items-start gap-3 md:items-center">
+        <footer className="glass-card flex flex-col gap-6 bg-[color:var(--color-surface)] p-6 md:flex-col md:items-start md:gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+          <div className="flex flex-1 items-start gap-3 lg:items-center">
             <Image
               src={logoSrc}
               alt="Inklura"
@@ -438,14 +438,14 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="flex w-full flex-col gap-2 text-left md:w-auto md:items-end md:text-right">
+          <div className="flex w-full flex-col gap-2 text-left md:w-full md:items-start md:text-left lg:w-auto lg:items-end lg:text-right">
             <a
-              className="self-start text-sm font-semibold text-[color:var(--color-brand-blue)] underline decoration-2 underline-offset-4 hover:text-[color:var(--color-brand-blue)] md:self-end"
+              className="self-start text-sm font-semibold text-[color:var(--color-brand-blue)] underline decoration-2 underline-offset-4 hover:text-[color:var(--color-brand-blue)] lg:self-end"
               href="https://www.inklura.fr/"
             >
               inklura.fr
             </a>
-            <p className="text-xs text-[color:var(--color-muted)] md:max-w-xs">
+            <p className="text-xs text-[color:var(--color-muted)] md:max-w-none lg:max-w-xs">
               30 jours gratuits, support inclus, démo live disponible.
             </p>
           </div>
