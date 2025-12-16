@@ -1,15 +1,15 @@
 {
-    "name": "next14-vuln-example",
-    "private": true,
-    "type": "module",
-    "scripts": {
-        "dev": "next dev -p 4000",
-        "build": "next build",
-        "start": "next start -p 4000"
-    },
-    "dependencies": {
-        "next": "14.0.0",
-        "react": "18.2.0",
-        "react-dom": "18.2.0"
-    }
+  "name": "next14-vuln-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 4000",
+    "build": "next build",
+    "start": "next start -p 4000"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
 }
